@@ -10,7 +10,7 @@ project(dacn_firmware)
 
 # NORDIC SDK APP START
 target_sources(app PRIVATE
-  src/main.c
+  src/main. src/sesor_data_collector.c
 )
-
+target_include_directories(app PRIVATE inc)
 # NORDIC SDK APP END
