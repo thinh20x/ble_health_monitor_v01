@@ -12,17 +12,44 @@
 // You can also visit the nRF DeviceTree extension documentation at https://docs.nordicsemi.com/bundle/nrf-connect-vscode/page/guides/ncs_configure_app.html#devicetree-support-in-the-extension
 
 
-{
+/*
+ * Copyright (c) 2024
+ * SPDX-License-Identifier: LicenseRef-Nordic-5-Clause
+ */
 
-sensor_sim: sensor_sim{
-
-compatible = "nordif, sensor-sim";
-
-acc-signal = "wave";
-
-acc-wave-type = "triangle";
-
-acc-wave-amplitude =< 10 >;
-
+/ {
+    sensor_sim: sensor_sim {
+        compatible = "nordic,sensor-sim";
+        status = "okay";
+        
+        acc-signal = "wave";
+        acc-wave-type = "triangle";
+        acc-wave-amplitude = <10>;
+    };
 };
+
+&i2c0 {
+
+    status = "okay";
+
+    bme688: bme688@76 {
+
+        compatible = "bosch, bme680";
+
+        status = "okay";
+
+        reg = <0x76>;
+
+    };
+
+    bmi270: bmi270@68 {
+
+        compatible = "bosch, bmi270";
+
+        status = "okay";
+
+        reg = <0x68>;
+
+    };
+
 };
