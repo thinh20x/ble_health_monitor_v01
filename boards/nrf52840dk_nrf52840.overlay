@@ -1,17 +1,3 @@
-// To get started, press Ctrl+Space to bring up the completion menu and view the available nodes.
-
-// You can also use the buttons in the sidebar to perform actions on nodes.
-// Actions currently available include:
-
-// * Enabling / disabling the node
-// * Adding the bus to a bus
-// * Removing the node
-// * Connecting ADC channels
-
-// For more help, browse the DeviceTree documentation at https://docs.zephyrproject.org/latest/guides/dts/index.html
-// You can also visit the nRF DeviceTree extension documentation at https://docs.nordicsemi.com/bundle/nrf-connect-vscode/page/guides/ncs_configure_app.html#devicetree-support-in-the-extension
-
-
 /*
  * Copyright (c) 2024
  * SPDX-License-Identifier: LicenseRef-Nordic-5-Clause
@@ -29,27 +15,17 @@
 };
 
 &i2c0 {
-
     status = "okay";
 
     bme688: bme688@76 {
-
-        compatible = "bosch, bme680";
-
+        compatible = "bosch,bme680";  // ← Không có dấu cách!
         status = "okay";
-
         reg = <0x76>;
-
     };
 
     bmi270: bmi270@68 {
-
-        compatible = "bosch, bmi270";
-
+        compatible = "bosch,bmi270";  // ← Không có dấu cách!
         status = "okay";
-
         reg = <0x68>;
-
     };
-
 };

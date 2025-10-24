@@ -34,4 +34,14 @@ config APP_CONTROL_SAMPLING_INTERVAL_S
 	help
 
 	 in seconds between sample data acquisition from sensors
+	
+config SIMULATED_SENSOR
+	bool "Use simulated sensor instead of real hardware"
+	default n
+	select SENSOR_SIM if SIMULATED_SENSOR
+	help
+	  Enable this to use Nordic's simulated sensor driver instead
+	  of real BME688/BMI270 hardware. Useful for testing without
+	  physical sensors connected.
+	  
 endmenu

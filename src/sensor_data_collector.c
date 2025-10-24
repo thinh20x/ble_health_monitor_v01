@@ -248,6 +248,6 @@ while (1) {
 
 
 
-K_THREAD_DEFINE (sensor_data_collector_id, SENSOR_THREAD_STACKSIZE, sensor_data_collector, NULL,
+K_THREAD_DEFINE(sensor_data_collector_id, SENSOR_THREAD_STACKSIZE, sensor_data_collector, NULL,
 
 NULL, NULL, SENSOR_THREAD_PRIORITY, 0, 1000);
